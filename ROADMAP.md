@@ -9,8 +9,8 @@
 - [ ] Simple challenges
 - [ ] More complex challenges
 - [ ] Fix issues & unintuitive behaviour that arise when testing challenges
-      - [ ] Permissions issue
-      - [ ] Make more intuitive
+- [ ] Permissions issue
+- [ ] Make more intuitive
 
 ## Hall of Fame
 - [ ] Decide exactly what it shows
